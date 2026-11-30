@@ -5,32 +5,34 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>EDITS - Edits de Futebol</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-body{background:#000 url('fundo.jpg') no-repeat center center fixed;background-size:cover;color:white;text-align:center}
-.fundo{ background:rgba(0,0,0,0.65);min-height:100vh;padding:30px 15px }
-h1{font-size:55px;letter-spacing:2px;margin-top:20px}
-p.sub{font-size:18px;margin:10px 0 25px}
-.cards{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-.card{background:rgba(0,0,0,0.75);border:1px solid #333;border-radius:15px;padding:20px;width:150px}
-.card.destaque{border:2px solid #25D366}
-.card h2{font-size:18px}
-.preco{font-size:30px;font-weight:bold;margin:12px 0}
-.card span{font-size:13px;color:#ccc}
-.btn{display:block;background:#25D366;color:white;text-decoration:none;font-weight:bold;font-size:18px;padding:18px;border-radius:15px;margin:30px auto 10px;max-width:400px}
-small{color:#ccc}
+* { margin:0; padding:0; box-sizing:border-box; font-family: Arial, sans-serif; }
+body {
+  min-height:100vh;
+  background: url('https://upload.wikimedia.org/wikipedia/commons/b/bb/Neymar_Jr._with_Al_Hilal%2C_3_October_2023_-_03_%28cropped%29.jpg') center / cover no-repeat fixed;
+  color:white;
+  display:flex; flex-direction:column; align-items:center; justify-content:center;
+  text-align:center; padding:20px;
+}
+body::before {
+  content:""; position:fixed; inset:0;
+  background: rgba(0,0,0,0.55); z-index:-1;
+}
+h1 { font-size:48px; letter-spacing:2px; text-shadow: 0 4px 20px rgba(0,0,0,0.8); }
+h1 span { color:#25D366; }
+p { font-size:20px; margin:15px 0 30px; }
+.btn {
+  background:#25D366; color:white; text-decoration:none;
+  padding:18px 35px; border-radius:50px; font-size:22px; font-weight:bold;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+}
+.btn:active { transform: scale(0.97); }
+small { margin-top:25px; opacity:0.8; }
 </style>
 </head>
 <body>
-<div class="fundo">
-<h1>EDITS</h1>
-<p class="sub">Edits de futebol que prendem atenção</p>
-<div class="cards">
-<div class="card"><h2>BASICO</h2><div class="preco">R$15</div><span>Edits 15s • 1 revisão</span></div>
-<div class="card destaque"><h2>PRO ⭐</h2><div class="preco">R$30</div><span>Edits 30s • 3 revisões</span></div>
-<div class="card"><h2>PREMIUM</h2><div class="preco">R$50</div><span>Edits 60s • Ilimitado</span></div>
-</div>
-<a class="btn" href="https://wa.me/5512991097785?text=Quero%20um%20edit!">PEDIR MEU EDIT NO WHATSAPP<br>12 99109-7785</a>
-<small>Resposta em até 2h • Pagamento via PIX</small>
-</div>
+<h1>EDITS <span>- Edits de Futebol</span></h1>
+<p>Edits profissionais de futebol ⚽<br>Encomende o seu agora!</p>
+<a class="btn" href="https://wa.me/5512991097785?text=Oi!%20Quero%20um%20edit%20de%20futebol!">📲 Pedir no WhatsApp</a>
+<small>@edits - Feito por Caio</small>
 </body>
 </html>
