@@ -3,34 +3,101 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Barbearia - Caio</title>
+<title>La Bella Pizzaria, Chopperia e Restaurante</title>
 <style>
-body{margin:0;font-family:Arial;background:#111;color:#fff;text-align:center}
-header{padding:30px 15px}
-header img{width:180px;border-radius:50%;border:3px solid #c9a227}
-h1{font-size:32px;margin:15px 0 5px}
-p{color:#ccc}
-.btn{display:inline-block;background:#c9a227;color:#000;padding:15px 30px;border-radius:30px;text-decoration:none;font-weight:bold;margin:15px 0}
-.galeria{display:flex;flex-wrap:wrap;justify-content:center;gap:15px;padding:20px}
-.galeria img{width:160px;height:200px;object-fit:cover;border-radius:15px;border:2px solid #c9a227}
-footer{padding:20px;color:#888;font-size:14px}
+body{margin:0;font-family:Georgia,serif;background:#14100c;color:#fff}
+.top{padding:15px 20px;display:flex;justify-content:space-between;font-size:14px;letter-spacing:1px}
+.hero{padding:60px 20px 40px;background:linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),url('https://images.unsplash.com/photo-1513104890138-7c749659a591?w=900');background-size:cover;background-position:center;text-align:left}
+.hero small{letter-spacing:3px;color:#d9a441;font-size:11px}
+.hero h1{font-size:42px;line-height:1.1;margin:15px 0}
+.hero h1 i{color:#d9a441}
+.hero p{color:#ddd;line-height:1.5}
+.btn{display:inline-block;background:#e88a1a;color:#fff;padding:14px 22px;border-radius:30px;text-decoration:none;font-weight:bold;margin-top:10px}
+.btn2{color:#fff;margin-left:15px}
+section{padding:35px 20px}
+h2{font-size:30px;line-height:1.2}
+h2 i{color:#d9a441}
+.card{background:#221a14;padding:18px;border-radius:15px;margin:12px 0;display:flex;justify-content:space-between;align-items:center}
+.card b{font-size:18px}
+.card span{color:#bbb;font-size:14px}
+input,select,textarea{width:100%;padding:14px;margin:8px 0;border-radius:12px;border:1px solid #444;background:#1e1712;color:#fff;box-sizing:border-box}
+.box{background:#221a14;padding:20px;border-radius:15px;margin-top:15px}
+footer{padding:30px 20px;color:#aaa;font-size:14px;line-height:1.6}
+.whats{position:fixed;bottom:20px;right:20px;background:#e88a1a;width:55px;height:55px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;text-decoration:none}
 </style>
 </head>
 <body>
-<header>
-<img src="IMG_1730.png">
-<h1>BARBEARIA DO CAIO</h1>
-<p>Corte • Barba • Estilo<br>Pindamonhangaba - SP</p>
-<a class="btn" href="https://wa.me/5512999999999">AGENDAR NO WHATSAPP</a>
-</header>
-
-<h2>🔥 NOSSOS CORTES</h2>
-<div class="galeria">
-<img src="IMG_1727.png">
-<img src="IMG_1728.png">
-<img src="IMG_1729.png">
+<div class="top"><b>La Bella Pizzaria</b><span>☰</span></div>
+<div class="hero">
+<small>MESA POSTA EM PINDAMONHANGABA</small>
+<h1>Mesa posta e comida <i>feita com cuidado</i></h1>
+<p>Pratos preparados na hora, do jeito que a casa sabe fazer.</p>
+<a class="btn" href="https://wa.me/551236455055?text=Oi! Quero reservar minha mesa na La Bella">Reservar minha mesa →</a>
+<a class="btn2" href="#cardapio">Ver o cardápio</a>
+<p style="font-size:13px;margin-top:20px">✓ Reserva e pedido pelo WhatsApp<br>✓ Comida feita na hora &nbsp; ✓ Tempero de casa</p>
 </div>
 
-<footer>© 2026 Barbearia do Caio - Todos os direitos reservados</footer>
+<section>
+<small style="color:#d9a441">+ NOSSA HISTÓRIA</small>
+<h2>Uma cozinha, um salão e a vontade de <i>servir bem</i></h2>
+<p style="color:#ccc;line-height:1.6">A casa começou com panela no fogo e gente com fome do outro lado do balcão. O cardápio cresce ouvindo quem senta à mesa, e o jeito de cozinhar continua o mesmo: ingrediente escolhido com cuidado, tempero da casa e prato que chega com capricho.</p>
+<p><b>La Bella Pizzaria, Chopperia e Restaurante</b></p>
+</section>
+
+<section id="cardapio">
+<small style="color:#d9a441">+ CARDÁPIO</small>
+<h2>Para comer <i>aqui ou levar</i></h2>
+<div class="card"><div><b>Almoço executivo</b><br><span>Prato do dia, feito na hora</span></div><span>+</span></div>
+<div class="card"><div><b>Jantar à la carte</b><br><span>Pratos da casa</span></div><span>+</span></div>
+<div class="card"><div><b>Café da manhã</b><br><span>Comece o dia bem</span></div><span>+</span></div>
+<p style="color:#aaa;font-size:14px">Toque no + para juntar os pratos na comanda.</p>
+</section>
+
+<section>
+<small style="color:#d9a441">+ A CASA</small>
+<h2>Um salão para sentar sem <i>olhar o relógio</i></h2>
+<p style="color:#ccc;line-height:1.6">Mesa posta e o barulho bom da cozinha trabalhando do outro lado. A casa foi pensada para quem quer ser rápido e para quem pode demorar, com o mesmo cuidado nas duas.</p>
+<div class="box"><b>✓ Ingrediente comprado no dia</b><p style="color:#bbb">A compra é feita em pouca quantidade e com frequência.</p></div>
+<div class="box"><b>✓ Porção que serve de verdade</b><p style="color:#bbb">O prato é montado para matar a fome de quem senta.</p></div>
+<div class="box"><b>✓ Quem atende conhece o prato</b><p style="color:#bbb">Quem serve a mesa sabe como cada um é feito.</p></div>
+</section>
+
+<section>
+<small style="color:#d9a441">+ COMO RESERVAR</small>
+<h2>Como reservar <i>a sua mesa</i></h2>
+<p><b>1. Diga quando e quantos</b><br><span style="color:#bbb">Mande o dia, o horário e o número de pessoas.</span></p>
+<p><b>2. A casa olha o salão</b><br><span style="color:#bbb">A gente confere o espaço e confirma sua mesa.</span></p>
+<p><b>3. Chegue e sente</b><br><span style="color:#bbb">No dia, sua mesa está separada, sem espera.</span></p>
+</section>
+
+<section>
+<small style="color:#d9a441">+ RESERVAR MESA</small>
+<h2>Sua mesa está a <i>uma mensagem</i></h2>
+<p style="color:#bbb">Diga o dia, o horário e quantas pessoas vêm.</p>
+<input placeholder="Seu nome">
+<input placeholder="Quantas pessoas? Ex: 2">
+<input type="date">
+<textarea placeholder="Observação - aniversário, criança, etc"></textarea>
+<a class="btn" style="width:100%;text-align:center;box-sizing:border-box" href="https://wa.me/551236455055?text=Oi! Quero reservar uma mesa na La Bella">Enviar pelo WhatsApp</a>
+</section>
+
+<section>
+<small style="color:#d9a441">+ ONDE ESTAMOS</small>
+<h2>Endereço, horário e <i>o caminho até a mesa</i></h2>
+<p style="color:#ccc">Estamos em Pindamonhangaba. Para reservar, pedir ou tirar uma dúvida antes de vir, o WhatsApp é o caminho mais curto até a cozinha.</p>
+<div class="box"><b>📍 ENDEREÇO</b><p>Rua Doutor R. Laerte Machado Guimarães, 160 - São Benedito, Pindamonhangaba - SP, 12410-180</p></div>
+<div class="box"><b>🕒 HORÁRIOS</b><p>Os horários do dia são confirmados pelo WhatsApp.</p></div>
+<div class="box"><b>📱 WHATSAPP</b><p style="color:#d9a441;font-size:20px"><b>(12) 3645-5055</b></p></div>
+</section>
+
+<footer>
+<b style="color:#fff">La Bella Pizzaria, Chopperia e Restaurante</b><br>
+Pratos preparados na hora, do jeito que a casa sabe fazer.<br><br>
+<b style="color:#d9a441">CONTATO</b><br>
+(12) 3645-5055<br>
+Rua Doutor R. Laerte Machado Guimarães, 160 - São Benedito, Pindamonhangaba - SP
+<br><br>© 2026 La Bella Pizzaria. Todos os direitos reservados.
+</footer>
+<a class="whats" href="https://wa.me/551236455055">💬</a>
 </body>
 </html>
