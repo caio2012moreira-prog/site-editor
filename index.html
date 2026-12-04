@@ -3,192 +3,210 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Stones Burger Grill - O Melhor Burger de Pindamonhangaba</title>
-<meta name="description" content="The Stones Burger Grill - Hambúrguer artesanal em Pindamonhangaba. Peça no WhatsApp (12) 99115-3810">
+<title>La Bella Pizzaria, Chopperia e Restaurante</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
-body{background:#0a0a0a;color:#fff;line-height:1.6}
-a{text-decoration:none}
-.topo{background:#111;padding:10px;text-align:center;font-size:13px;color:#ffcc00;position:sticky;top:0;z-index:99}
-header{background:linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.85)),url('https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=1200');background-size:cover;background-position:center;text-align:center;padding:80px 20px 60px}
-header .logo{font-size:60px}
-header h1{font-size:46px;line-height:1.1;color:#fff;text-transform:uppercase}
-header h1 span{color:#ff2b2b}
-header p{font-size:18px;color:#ddd;margin-top:12px}
-.badge{display:inline-block;background:#ffcc00;color:#000;padding:6px 14px;border-radius:20px;font-weight:bold;font-size:13px;margin-top:12px}
-.btn{display:inline-block;margin-top:22px;background:#25D366;color:#fff;padding:16px 32px;border-radius:50px;font-weight:bold;font-size:18px;box-shadow:0 5px 20px rgba(37,211,102,.4)}
-.btn2{display:inline-block;margin-top:12px;background:#ff2b2b;color:#fff;padding:12px 24px;border-radius:50px;font-weight:bold}
-section{padding:35px 20px;max-width:950px;margin:auto}
-h2{font-size:28px;margin-bottom:6px;color:#fff}
-h2 span{color:#ff2b2b}
-.sub{color:#aaa;margin-bottom:20px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
-@media(max-width:600px){.grid{grid-template-columns:1fr}header h1{font-size:36px}}
-.card{background:#1a1a1a;border-radius:18px;overflow:hidden;border:1px solid #2a2a2a}
-.card img{width:100%;height:180px;object-fit:cover}
-.card-body{padding:15px}
-.card-body h3{font-size:19px}
-.card-body p{color:#bbb;font-size:14px;margin:8px 0;min-height:42px}
-.card-footer{display:flex;justify-content:space-between;align-items:center}
-.price{color:#ffcc00;font-weight:900;font-size:20px}
-.add{background:#25D366;color:#fff;padding:8px 16px;border-radius:20px;font-weight:bold;font-size:14px}
-.destaque{border:2px solid #ffcc00;position:relative}
-.selo{position:absolute;top:10px;left:10px;background:#ffcc00;color:#000;padding:4px 10px;border-radius:20px;font-size:12px;font-weight:bold}
-.sobre{background:#141414;border-radius:20px;padding:25px;display:flex;gap:20px;align-items:center}
-.sobre img{width:160px;height:160px;object-fit:cover;border-radius:15px}
-@media(max-width:600px){.sobre{flex-direction:column;text-align:center}}
-.sobre p{color:#ccc;margin-top:10px}
-.combo{background:linear-gradient(135deg,#ff2b2b,#7a0000);border-radius:20px;padding:25px;text-align:center}
-.combo h3{font-size:26px}
-.combo p{margin:10px 0}
-.combo .preco-antigo{text-decoration:line-through;color:#ffb3b3}
-.combo .preco-novo{font-size:32px;font-weight:900;color:#ffcc00}
-.passo{background:#1a1a1a;border-radius:15px;padding:20px;text-align:center}
-.passo .num{font-size:32px}
-.info{background:#1a1a1a;border-radius:20px;padding:25px;line-height:2}
-.info b{color:#ffcc00}
-.horario-table{width:100%;border-collapse:collapse;margin-top:10px}
-.horario-table td{padding:8px;border-bottom:1px solid #333}
-.horario-table td:last-child{text-align:right;color:#ffcc00;font-weight:bold}
-.aberto{color:#25D366!important}
-.fechado{color:#ff2b2b!important}
-.avaliacao{background:#1a1a1a;padding:18px;border-radius:15px;margin-bottom:12px}
-.avaliacao .estrelas{color:#ffcc00;font-size:18px}
-.avaliacao p{color:#ddd;margin-top:6px}
-.avaliacao small{color:#888}
-.galeria{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
-.galeria img{width:100%;height:130px;object-fit:cover;border-radius:12px}
-@media(max-width:600px){.galeria{grid-template-columns:1fr 1fr}}
-.mapa iframe{width:100%;height:260px;border:0;border-radius:15px}
-footer{text-align:center;padding:40px 20px;color:#777;font-size:13px}
-.whats-flutuante{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;padding:16px 22px;border-radius:50px;font-weight:bold;box-shadow:0 8px 25px rgba(0,0,0,.6);z-index:100}
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#14110e;--bg2:#1c1814;--cream:#f3ecdd;--gold:#c9a24a;--gold2:#d4af6a;--btn:#b04a2f;--btn2:#c65a3a;--muted:#b8ad9c;--card:#211d18;--line:rgba(201,162,74,.25)}
+body{background:var(--bg);color:var(--cream);font-family:'Inter',sans-serif;line-height:1.6}
+h1,h2,h3,.serif{font-family:'Cormorant Garamond',serif;font-weight:600;line-height:1.05}
+i,em{font-style:italic;color:var(--gold2)}
+a{color:inherit;text-decoration:none}
+section{padding:64px 20px;max-width:520px;margin:0 auto}
+.label{font-size:11px;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.label:before{content:"+";font-size:16px}
+/* HEADER */
+header{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(20,17,14,.92);backdrop-filter:blur(10px);display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid rgba(255,255,255,.06)}
+header b{font-family:'Cormorant Garamond',serif;font-size:19px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:260px}
+.menu{font-size:22px;line-height:1}
+/* HERO */
+.hero{padding:110px 20px 0;max-width:520px;margin:0 auto;position:relative}
+.hero-bg{border-radius:28px;overflow:hidden;position:relative;min-height:560px;background:#000}
+.hero-bg img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;opacity:.75}
+.hero-bg:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,.15) 35%,rgba(20,17,14,.95) 92%)}
+.hero-content{position:relative;z-index:2;padding:28px 22px 30px}
+.hero small{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#e8ddc8}
+.hero h1{font-size:48px;margin:12px 0 12px}
+.hero p{color:#e8ddc8;font-size:15px;max-width:340px}
+.btns{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+.btn{background:var(--btn);color:#fff;padding:14px 18px;border-radius:999px;font-weight:600;font-size:14px;display:inline-flex;align-items:center;gap:8px}
+.btn-ghost{border:1px solid rgba(255,255,255,.35);padding:14px 18px;border-radius:999px;font-size:14px}
+.tags{display:flex;gap:16px;flex-wrap:wrap;margin-top:22px;font-size:12px;color:#e8ddc8}
+.tags span{display:flex;align-items:center;gap:6px}
+.tags span:before{content:"•";color:var(--gold)}
+/* HISTORIA */
+.chef{border-radius:50% 50% 28px 28px;overflow:hidden;height:360px;margin-bottom:28px}
+.chef img{width:100%;height:100%;object-fit:cover}
+.big{font-size:38px;margin-bottom:18px}
+.drop{font-size:56px;float:left;line-height:.8;padding-right:10px;color:var(--gold);font-family:'Cormorant Garamond',serif}
+.txt{color:var(--muted);font-size:15px}
+.txt b{color:var(--cream)}
+.center{text-align:center}
+.center .label{justify-content:center}
+/* CARDAPIO */
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;display:flex;align-items:center;gap:14px;margin-bottom:12px}
+.card img{width:58px;height:58px;border-radius:50%;object-fit:cover}
+.card b{font-family:'Cormorant Garamond',serif;font-size:21px;font-weight:600}
+.card span{margin-left:auto;font-size:22px;color:var(--gold)}
+.note{font-size:13px;color:var(--muted);margin-top:14px;display:flex;gap:8px}
+/* A CASA */
+.img-round{border-radius:22px;overflow:hidden;height:300px;margin:20px 0}
+.img-round img{width:100%;height:100%;object-fit:cover}
+/* DO NOSSO JEITO */
+.feat{display:flex;gap:14px;margin-bottom:26px}
+.feat .icon{width:44px;height:44px;min-width:44px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font-size:20px}
+.feat b{font-family:'Cormorant Garamond',serif;font-size:22px;display:block}
+.feat p{color:var(--muted);font-size:14px}
+/* RESERVAR */
+.step{display:flex;gap:16px;margin-bottom:24px}
+.num{font-family:'Cormorant Garamond',serif;font-size:42px;color:var(--gold);line-height:1;min-width:30px}
+.step b{font-family:'Cormorant Garamond',serif;font-size:22px;display:block}
+.step p{color:var(--muted);font-size:14px}
+/* FAQ */
+.faq{border-bottom:1px solid rgba(255,255,255,.08);padding:18px 0;display:flex;justify-content:space-between;align-items:center;font-family:'Cormorant Garamond',serif;font-size:21px}
+.faq span{color:var(--gold)}
+/* FORM */
+.form{background:var(--card);border-radius:24px;padding:22px;border:1px solid var(--line)}
+.tabs{display:flex;gap:8px;margin-bottom:18px}
+.tabs button{flex:1;padding:12px;border-radius:999px;border:0;font-weight:600;cursor:pointer}
+.tabs .on{background:var(--btn);color:#fff}
+.tabs .off{background:#2a251f;color:var(--cream)}
+label{font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);display:block;margin:14px 0 8px}
+input,select,textarea{width:100%;background:#14110e;border:1px solid rgba(255,255,255,.12);color:#fff;padding:14px;border-radius:12px;font-size:15px;outline:none}
+.row{display:flex;gap:10px;align-items:center}
+.qty{display:flex;align-items:center;gap:14px;background:#14110e;border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:10px 14px}
+.qty button{background:none;border:0;color:#fff;font-size:22px;cursor:pointer}
+.days{display:flex;gap:8px;flex-wrap:wrap}
+.days button{background:#14110e;border:1px solid rgba(255,255,255,.12);color:#fff;padding:10px;border-radius:12px;min-width:58px;cursor:pointer}
+.days button small{display:block;font-size:10px;color:var(--muted)}
+.days .sel{border-color:var(--gold);background:#2a231a}
+.send{width:100%;background:var(--btn);color:#fff;border:0;padding:16px;border-radius:999px;font-weight:700;font-size:15px;margin-top:18px;cursor:pointer}
+.small{font-size:12px;color:var(--muted);text-align:center;margin-top:10px}
+/* ONDE */
+.info{display:flex;gap:14px;margin-bottom:20px}
+.info b{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:4px}
+.info p{font-size:15px}
+.info .gold{color:var(--gold2);font-size:19px;font-family:'Cormorant Garamond',serif}
+/* FOOTER */
+footer{padding:50px 20px 90px;max-width:520px;margin:0 auto;border-top:1px solid rgba(255,255,255,.08)}
+footer h3{font-size:28px;margin-bottom:6px}
+footer p{color:var(--muted);font-size:14px}
+.nav{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:26px 0}
+.nav a{color:var(--cream);font-size:14px}
+.nav span{display:block;font-size:11px;letter-spacing:.2em;color:var(--gold);margin-bottom:14px}
+/* WHATS */
+.wpp{position:fixed;right:16px;bottom:16px;width:56px;height:56px;border-radius:50%;background:#f0a13a;display:grid;place-items:center;font-size:26px;z-index:60;box-shadow:0 10px 30px rgba(0,0,0,.5)}
 </style>
 </head>
 <body>
 
-<div class="topo">🔥 HOJE ABERTO 18:30 - 00:00 • PEÇA NO WHATSAPP (12) 99115-3810 🔥</div>
+<header><b>La Bella Pizzaria, Chopperia e Restaurante</b><div class="menu">☰</div></header>
 
-<header>
-<div class="logo">🤘🪨</div>
-<h1>THE STONES<br><span>BURGER GRILL</span></h1>
-<p>Hambúrguer artesanal, smash, grelhado no fogo e com muito rock'n'roll em Pindamonhangaba</p>
-<div class="badge">⭐ 4.9 - MAIS DE 800 AVALIAÇÕES</div><br>
-<a class="btn" href="https://wa.me/5512991153810?text=Oi! Quero pedir um lanche no The Stones Burger Grill!">🟢 PEDIR NO WHATSAPP</a><br>
-<a class="btn2" href="#cardapio">🍔 VER CARDÁPIO</a>
-</header>
+<div class="hero">
+  <div class="hero-bg">
+    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=900&q=80" alt="Comida da casa">
+    <div class="hero-content">
+      <small>— Mesa posta em Pindamonhangaba</small>
+      <h1>Mesa posta e comida <i>feita com cuidado</i></h1>
+      <p>Pratos preparados na hora, do jeito que a casa sabe fazer.</p>
+      <div class="btns"><a class="btn" href="#reservar">Reservar minha mesa →</a><a class="btn-ghost" href="#cardapio">Ver o cardápio</a></div>
+      <div class="tags"><span>Reserva e pedido pelo WhatsApp</span><span>Comida feita na hora</span><span>Tempero de casa</span></div>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="chef"><img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=900&q=80" alt="Chef"></div>
+  <div class="label">Nossa História</div>
+  <h2 class="big">Uma cozinha, um salão e a vontade de <i>servir bem</i></h2>
+  <p class="txt"><span class="drop">A</span> casa começou com panela no fogo e gente com fome do outro lado do balcão. O cardápio cresce ouvindo quem senta à mesa, e o jeito de cozinhar continua o mesmo: <b>ingrediente escolhido com cuidado, tempero da casa e prato que chega do jeito que a gente gosta de comer.</b></p>
+  <br>
+  <div class="center"><p style="font-family:'Cormorant Garamond',serif;font-size:24px">La Bella Pizzaria, Chopperia e Restaurante</p><p class="txt">Delivery &nbsp;•&nbsp; Eventos e buffet</p></div>
+</section>
 
 <section id="cardapio">
-<h2>🍔 <span>Cardápio</span> Completo</h2>
-<p class="sub">Todos os lanches acompanham maionese da casa. Pão brioche fresco todos os dias.</p>
-
-<h3 style="margin:15px 0;color:#ffcc00">🔥 CLÁSSICOS DA CASA</h3>
-<div class="grid">
-<div class="card destaque"><span class="selo">MAIS PEDIDO</span><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600"><div class="card-body"><h3>Stones Clássico</h3><p>Blend 160g, cheddar cremoso, alface americana, tomate, picles e maionese Stones</p><div class="card-footer"><span class="price">R$ 32,90</span><a class="add" href="https://wa.me/5512991153810?text=Quero o Stones Clássico">Pedir +</a></div></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?w=600"><div class="card-body"><h3>Stones Duplo Smash</h3><p>Dois smash 90g, queijo duplo, bacon crocante, cebola caramelizada e barbecue defumado</p><div class="card-footer"><span class="price">R$ 44,90</span><a class="add" href="https://wa.me/5512991153810?text=Quero o Stones Duplo Smash">Pedir +</a></div></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=600"><div class="card-body"><h3>Stones Bacon Explosão</h3><p>Blend 180g, muito bacon, cheddar inglês, onion rings e molho especial</p><div class="card-footer"><span class="price">R$ 46,90</span><a class="add" href="https://wa.me/5512991153810?text=Quero o Bacon Explosão">Pedir +</a></div></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1520072959219-c595dc870360?w=600"><div class="card-body"><h3>Stones Chicken Crispy</h3><p>Frango empanado crocante, cheddar, alface, tomate e molho ranch</p><div class="card-footer"><span class="price">R$ 34,90</span><a class="add" href="https://wa.me/5512991153810?text=Quero o Chicken Crispy">Pedir +</a></div></div></div>
-</div>
-
-<h3 style="margin:25px 0 15px;color:#ffcc00">🍟 PORÇÕES & ACOMPANHAMENTOS</h3>
-<div class="grid">
-<div class="card"><img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=600"><div class="card-body"><h3>Batata Stones</h3><p>Batata rústica, cheddar cremoso, bacon e cebolinha</p><div class="card-footer"><span class="price">R$ 24,90</span><a class="add" href="https://wa.me/5512991153810?text=Quero Batata Stones">Pedir +</a></div></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1603064752734-4c48eff53d05?w=600"><div class="card-body"><h3>Onion Rings</h3><p>Anéis de cebola empanados crocantes com molho barbecue</p><div class="card-footer"><span class="price">R$ 22,90</span><a class="add" href="https://wa.me/5512991153810?text=Quero Onion Rings">Pedir +</a></div></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?w=600"><div class="card-body"><h3>Nuggets da Casa (8 un)</h3><p>Nuggets crocantes de frango com molho da casa</p><div class="card-footer"><span class="price">R$ 21,90</span><a class="add" href="https://wa.me/5512991153810?text=Quero Nuggets">Pedir +</a></div></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1579954115545-a95591f28bfc?w=600"><div class="card-body"><h3>Batata Tradicional</h3><p>Porção generosa de batata frita sequinha com sal especial</p><div class="card-footer"><span class="price">R$ 18,90</span><a class="add" href="https://wa.me/5512991153810?text=Quero Batata Tradicional">Pedir +</a></div></div></div>
-</div>
-
-<h3 style="margin:25px 0 15px;color:#ffcc00">🥤 BEBIDAS & SOBREMESAS</h3>
-<div class="grid">
-<div class="card"><img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=600"><div class="card-body"><h3>Milkshake Chocolate</h3><p>Chocolate cremoso, calda, chantilly e pedacinhos de brownie</p><div class="card-footer"><span class="price">R$ 19,90</span><a class="add" href="https://wa.me/5512991153810?text=Quero Milkshake Chocolate">Pedir +</a></div></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1553787499-6f9133860278?w=600"><div class="card-body"><h3>Milkshake Morango</h3><p>Morango natural batido com sorvete de baunilha</p><div class="card-footer"><span class="price">R$ 19,90</span><a class="add" href="https://wa.me/5512991153810?text=Quero Milkshake Morango">Pedir +</a></div></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1554866585-cd94860890b7?w=600"><div class="card-body"><h3>Refrigerante Lata</h3><p>Coca-Cola, Guaraná, Sprite - 350ml gelada</p><div class="card-footer"><span class="price">R$ 7,00</span><a class="add" href="https://wa.me/5512991153810?text=Quero Refrigerante">Pedir +</a></div></div></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=600"><div class="card-body"><h3>Brownie com Sorvete</h3><p>Brownie quentinho com sorvete de creme e calda de chocolate</p><div class="card-footer"><span class="price">R$ 18,90</span><a class="add" href="https://wa.me/5512991153810?text=Quero Brownie">Pedir +</a></div></div></div>
-</div>
+  <div class="label">Cardápio</div>
+  <h2 class="big">Para comer <i>aqui ou levar</i></h2>
+  <p class="txt" style="margin-bottom:22px">Os pratos que saem da cozinha, com a mesma atenção na mesa e na embalagem. Escolha o seu e combine pelo WhatsApp.</p>
+  <div style="display:flex;gap:16px;font-size:13px;color:var(--muted);margin-bottom:16px"><span><i style="color:var(--gold)">À mesa 03</i></span><span>Para levar e eventos 03</span></div>
+  <div class="card"><img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=200&q=80"><b>Almoço executivo</b><span>+</span></div>
+  <div class="card"><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=200&q=80"><b>Jantar à la carte</b><span>+</span></div>
+  <div class="card"><img src="https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?w=200&q=80"><b>Café da manhã</b><span>+</span></div>
+  <p class="note">＋ Toque no + para juntar os pratos na comanda. Ela segue com você até o pedido.</p>
 </section>
 
 <section>
-<div class="combo">
-<h3>🤘 COMBO STONES PARA 2</h3>
-<p>2 Stones Clássico + Batata Stones Grande + 2 Refrigerantes</p>
-<p><span class="preco-antigo">De R$ 104,70 por</span><br><span class="preco-novo">R$ 84,90</span></p>
-<a class="btn" href="https://wa.me/5512991153810?text=Quero o COMBO STONES PARA 2 por R$ 84,90">QUERO ESSE COMBO</a>
-</div>
+  <div class="label">A Casa</div>
+  <h2 class="big">Um salão para sentar sem <i>olhar o relógio</i></h2>
+  <p class="txt">Mesa posta e o barulho bom da cozinha trabalhando do outro lado. A casa foi pensada para a refeição que pode ser rápida e para a que pode demorar, com o mesmo cuidado nas duas.</p>
+  <div class="img-round"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=900&q=80"></div>
 </section>
 
 <section>
-<h2>🪨 <span>Sobre</span> o The Stones</h2>
-<div class="sobre">
-<img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=600">
-<div>
-<h3>Mais que uma hamburgueria, um estilo de vida</h3>
-<p>O The Stones nasceu em Pindamonhangaba com uma ideia simples: fazer o hambúrguer que a gente sempre quis comer. Blend fresco, pão brioche feito no dia, bacon crocante de verdade e molhos que só a gente tem.</p>
-<p>Ambiente com muito rock, atendimento rápido e aquele cheirinho de grelha que dá fome só de passar na porta.</p>
-<p><b>✅ Blend 100% artesanal &nbsp; ✅ Pão fresco &nbsp; ✅ Grelha no fogo &nbsp; ✅ Delivery rápido</b></p>
-</div>
-</div>
+  <div class="label">Do Nosso Jeito</div>
+  <h2 class="big">Por que a mesa aqui <i>é diferente</i></h2>
+  <div class="feat"><div class="icon">🥘</div><div><b>Tempero da casa</b><p>Molho, caldo e tempero acertados no ponto. Do jeito que a gente gosta de comer em casa.</p></div></div>
+  <div class="feat"><div class="icon">🛒</div><div><b>Ingrediente comprado no dia</b><p>A compra é feita em pouca quantidade e com frequência, para nada ficar guardado além do tempo.</p></div></div>
+  <div class="feat"><div class="icon">🍽️</div><div><b>Porção que serve de verdade</b><p>O prato é montado para matar a fome de quem senta, sem truque de apresentação para esconder a quantidade.</p></div></div>
+  <div class="feat"><div class="icon">👨‍🍳</div><div><b>Quem atende conhece o prato</b><p>Fica à mesa sabe como cada um é feito e ajuda a escolher. É só perguntar.</p></div></div>
+  <div class="feat"><div class="icon">📦</div><div><b>Para viagem com o mesmo capricho</b><p>O prato que vai embalado é montado na mesma hora, do jeito que vai para a mesa, para chegar bonito em casa.</p></div></div>
 </section>
 
 <section>
-<h2>📸 <span>Galeria</span></h2>
-<div class="galeria">
-<img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500">
-<img src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?w=500">
-<img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=500">
-<img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=500">
-<img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=500">
-<img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=500">
-</div>
+  <div class="label">Como Reservar</div>
+  <h2 class="big">Como reservar <i>a sua mesa</i></h2>
+  <p class="txt" style="margin-bottom:26px">Para grupos, é só chamar no seu WhatsApp. Sem espera. Uma conversa curta pelo WhatsApp.</p>
+  <div class="step"><div class="num">1</div><div><b>Diga quando e quantos</b><p>Mande o dia, o horário e o número de pessoas. Se for ocasião especial, conte também.</p></div></div>
+  <div class="step"><div class="num">2</div><div><b>A casa olha o salão</b><p>A gente confere o espaço, confirma a mesa para você e combina qualquer detalhe que precise.</p></div></div>
+  <div class="step"><div class="num">3</div><div><b>Chegue e sente</b><p>No dia, a mesa está separada no seu nome. Sem espera. É só sentar e aproveitar.</p></div></div>
 </section>
 
 <section>
-<h2>🛵 <span>Como</span> Pedir</h2>
-<div class="grid">
-<div class="passo"><div class="num">1️⃣</div><h3>Escolha</h3><p>Escolha seu lanche favorito no cardápio acima</p></div>
-<div class="passo"><div class="num">2️⃣</div><h3>Chama no Whats</h3><p>Clique em Pedir e manda seu pedido direto no WhatsApp</p></div>
-<div class="passo"><div class="num">3️⃣</div><h3>Receba em casa</h3><p>Entrega rápida em toda Pindamonhangaba em 30-45 min</p></div>
-<div class="passo"><div class="num">4️⃣</div><h3>Aproveite</h3><p>Coma quentinho e marca a gente no Instagram!</p></div>
-</div>
+  <div class="label">Antes de Vir</div>
+  <h2 class="big">Antes de vir, <i>as respostas</i></h2>
+  <div class="faq">Precisa reservar mesa? <span>+</span></div>
+  <div class="faq">Vocês recebem grupos e aniversários? <span>+</span></div>
+  <div class="faq">Onde fica e como chego? <span>+</span></div>
+  <div class="faq">Qual é o horário de funcionamento? <span>+</span></div>
+  <div class="faq">Tem lugar para criança? <span>+</span></div>
+  <div class="faq">Tem prato do dia ou cardápio fixo? <span>+</span></div>
+</section>
+
+<section id="reservar">
+  <div class="label">Reservar Mesa</div>
+  <h2 class="big">Sua mesa está a <i>uma mensagem</i></h2>
+  <p class="txt" style="margin-bottom:20px">Diga o dia, o horário e quantas pessoas vêm, ou peça direto pelo WhatsApp.</p>
+  <div class="form">
+    <div class="tabs"><button class="on">Reservar mesa</button><button class="off">Fazer pedido</button></div>
+    <label>Seu nome</label><input placeholder="Como te chamar?">
+    <label>Pessoas</label><div class="row"><div class="qty"><button>-</button><b>2</b><button>+</button></div><input type="time" value="19:00"></div>
+    <label>Dia</label>
+    <div class="days">
+      <button class="sel"><small>HOJE</small>03</button><button><small>AMANHÃ</small>04</button><button><small>SÁB</small>05</button><button><small>DOM</small>06</button><button><small>SEG</small>07</button>
+    </div>
+    <label>Observação</label><textarea rows="2" placeholder="Aniversário, criança, preferência de mesa..."></textarea>
+    <button class="send" onclick="window.open('https://wa.me/551236455055?text=Olá! Quero reservar uma mesa na La Bella!')">Enviar pelo WhatsApp</button>
+    <p class="small">Ao enviar, abrimos o WhatsApp com tudo escrito. A confirmação é feita por lá.</p>
+  </div>
 </section>
 
 <section>
-<h2>⭐ <span>O que dizem</span> nossos clientes</h2>
-<div class="avaliacao"><div class="estrelas">★★★★★</div><p>"Melhor hambúrguer de Pinda, sem discussão! O Duplo Smash é absurdo de bom."</p><small>- Lucas M. - Google</small></div>
-<div class="avaliacao"><div class="estrelas">★★★★★</div><p>"Pedi 19h, chegou 19:35 quentinho. Batata com cheddar é viciante."</p><small>- Fernanda S. - iFood</small></div>
-<div class="avaliacao"><div class="estrelas">★★★★★</div><p>"Lugar top, som bom, lanche gigante e preço justo. Virei cliente fiel."</p><small>- Caio H. - Google</small></div>
-<div class="avaliacao"><div class="estrelas">★★★★★</div><p>"O combo para 2 salvou nossa sexta! Veio tudo certinho."</p><small>- Juliana P. - Instagram</small></div>
-</section>
-
-<section>
-<h2>📍 <span>Endereço</span> & Horários</h2>
-<div class="info">
-<b>📍 Endereço:</b> Av. João Ayrton Balarin, 156 - Pindamonhangaba/SP<br>
-<b>📱 WhatsApp:</b> (12) 99115-3810<br>
-<b>🛵 Delivery:</b> Toda Pindamonhangaba - Taxa a partir de R$ 4,00<br>
-<b>💳 Pagamento:</b> Pix, Dinheiro, Crédito e Débito<br>
-<table class="horario-table">
-<tr><td>Segunda-feira</td><td class="fechado">FECHADO</td></tr>
-<tr><td>Terça-feira</td><td class="aberto">18:30 - 00:00</td></tr>
-<tr><td>Quarta-feira</td><td class="aberto">18:30 - 00:00</td></tr>
-<tr><td>Quinta-feira</td><td class="aberto">18:30 - 00:00</td></tr>
-<tr><td>Sexta-feira</td><td class="aberto">18:30 - 00:00</td></tr>
-<tr><td>Sábado</td><td class="aberto">18:30 - 00:00</td></tr>
-<tr><td>Domingo</td><td class="aberto">18:30 - 00:00</td></tr>
-</table>
-</div>
-<div class="mapa" style="margin-top:15px">
-<iframe src="https://www.google.com/maps?q=Av.+Jo%C3%A3o+Ayrton+Balarin,+156+Pindamonhangaba&output=embed"></iframe>
-</div>
+  <div class="label">Onde Estamos</div>
+  <h2 class="big">Endereço, horário e <i>o caminho até a mesa</i></h2>
+  <p class="txt" style="margin-bottom:24px">Estamos em Pindamonhangaba. Para reservar, pedir ou tirar uma dúvida antes de vir, o WhatsApp é o caminho mais curto até a cozinha.</p>
+  <div class="info"><span>📍</span><div><b>Endereço</b><p>Rua Doutor R. Laerte Machado Guimarães, 160 - São Benedito, Pindamonhangaba, SP - 12410-180</p><p style="color:var(--gold)">Como chegar →</p></div></div>
+  <div class="info"><span>🕐</span><div><b>Horários</b><p>Os horários do dia são confirmados pelo WhatsApp.</p></div></div>
+  <div class="info"><span>💬</span><div><b>WhatsApp</b><p class="gold">(12) 3645-5055</p></div></div>
 </section>
 
 <footer>
-<b style="color:#fff;font-size:16px">THE STONES BURGER GRILL</b><br>
-Av. João Ayrton Balarin, 156 - Pindamonhangaba/SP<br>
-WhatsApp (12) 99115-3810 | Terça a Domingo 18:30 - 00:00<br><br>
-© 2026 The Stones Burger Grill - Todos os direitos reservados<br>
-Site feito para demonstração
+  <h3>La Bella Pizzaria, Chopperia e Restaurante</h3>
+  <p>Pratos preparados na hora, do jeito que a casa sabe fazer.</p>
+  <div class="nav"><div><span>Navegação</span><a href="#">História</a><br><a href="#">A casa</a><br><a href="#">Como reservar</a><br><a href="#reservar">Reservar</a></div><div><span>&nbsp;</span><a href="#cardapio">Cardápio</a><br><a href="#">Do nosso jeito</a><br><a href="#">Perguntas</a><br><a href="#">Contato</a></div></div>
+  <p><b style="color:var(--cream)">CONTATO</b><br>(12) 3645-5055<br>Rua Doutor R. Laerte Machado Guimarães, 160 - São Benedito, Pindamonhangaba, SP - 12410-180</p>
+  <br><p style="font-size:12px">© La Bella Pizzaria, Chopperia e Restaurante. Todos os direitos reservados. Imagens ilustrativas.</p>
 </footer>
 
-<a class="whats-flutuante" href="https://wa.me/5512991153810?text=Oi! Quero pedir um lanche no The Stones!">💬 PEDIR AGORA</a>
-
+<a class="wpp" href="https://wa.me/551236455055?text=Olá! Vim pelo site da La Bella!">💬</a>
 </body>
 </html>
